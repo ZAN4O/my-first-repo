@@ -16,5 +16,5 @@
 
 1. Установите зависимости:
 bash
-npm istall
+npm install
 npm start
